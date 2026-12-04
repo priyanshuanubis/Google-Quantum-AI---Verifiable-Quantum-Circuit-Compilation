@@ -1,0 +1,15 @@
+# Competition raw data & binaries (contains files >100 MB such as dqi.kmb and FeMoCo76o113e.fcidump)
+Data/
+
+# Build / verification artifacts
+submission.zip
+receipt.json
+*.kmb
+*.kmx
+*.npz
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
